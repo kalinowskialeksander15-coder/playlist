@@ -1,0 +1,61 @@
+# Świat, w którym gra muzyka (puste = wszystkie światy)
+world: lobby
+
+# Zasięg w blokach od głośnika.
+# 0 = BEZ LIMITU - muzyka gra tak samo głośno w całym świecie, nieważne jak daleko odejdziesz
+range: 0
+
+# Używane tylko, gdy range > 0
+speaker:
+  x: 58.685
+  y: 104
+  z: 9.560
+
+# Głośność dźwięku (wartość > 1 zwiększa zasięg słyszalności: 16 = ok. 256 bloków
+# wokół gracza, więc muzyka nie ucicha nawet podczas szybkiego biegu czy lotu).
+volume: 16.0
+
+permission: playlist.vip
+
+gui:
+  title: "&8&lPlaylista"
+  stop-slot: 22
+  stop-name: "&c&lZATRZYMAJ"
+  stop-lore:
+    - "&7Wyłącza muzykę"
+
+messages:
+  no-permission: "&cTo jest tylko dostępne dla VIP"
+  started: "&aWłączono: &f%name%"
+  stopped: "&eMuzyka zatrzymana."
+  players-only: "Tylko dla graczy."
+
+# Każdy utwór to 'chunks' kawałków po 5 sekund (dźwięki gramy.<id>.<numer> z resource packa)
+tracks:
+  chirp:
+    name: "&e&lEKIPA - 3KIPA"
+    lore:
+      - "&7PARODIA MINECRAFT Spętany"
+      - ""
+      - "&aKliknij, aby włączyć"
+    disc: MUSIC_DISC_CHIRP
+    slot: 11
+    chunks: 61
+  '13':
+    name: "&e&lAK47 - Young Multi"
+    lore:
+      - "&7AK47 by Olek"
+      - ""
+      - "&aKliknij, aby włączyć"
+    disc: MUSIC_DISC_13
+    slot: 13
+    chunks: 44
+  cat:
+    name: "&e&lZnowu Mam Bana"
+    lore:
+      - "&7A Minecraft Parody - Blowek"
+      - ""
+      - "&aKliknij, aby włączyć"
+    disc: MUSIC_DISC_CAT
+    slot: 15
+    chunks: 39
